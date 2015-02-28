@@ -17,7 +17,7 @@ We should integrate as much as possible!
 - Tap: select and speak
 - Double tap: activate
 
-###### VoiceOver Gestures that should be that should override conflicting gestures when VoiceOver is active
+###### Gestures that should be that should override conflicting gestures when VoiceOver is active
 
 - Swipe right: select and speak the next element 
 - Three finger swipe: scroll
