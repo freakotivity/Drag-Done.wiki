@@ -1,5 +1,4 @@
-### Link to Forum Accessibility Discussion
-[Forum/wiki/iOS-Accessibility-API](https://github.com/freakotivity/Forum/wiki/iOS-Accessibility-API)
+### [Link to Forum Accessibility Discussion: Forum/wiki/iOS-Accessibility-API](https://github.com/freakotivity/Forum/wiki/iOS-Accessibility-API)
 
 ### Your Implementation in the Drag Done iOS App
 
