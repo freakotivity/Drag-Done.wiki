@@ -7,5 +7,5 @@ We should integrate as much as possible!
 ##### Your Users Needs
 
 - Physical and Motor: Switch Control
-- Vision: VoiceOver & Low vision accommodations
+- Vision: VoiceOver, Low vision accommodations and Reduce Motion
 - Mental Illness/Dissorder: Out of the box voiceOver / if user not preset it in the settings
