@@ -12,12 +12,12 @@ We should integrate as much as possible!
 
 ##### VoiceOver cheat sheet
 
-####### VoiceOver Gestures that should be there even if VoiceOver is not activated
+###### VoiceOver Gestures that should be there even if VoiceOver is not activated
 
 - Tap: select and speak
 - Double tap: activate
 
-####### VoiceOver Gestures that should be that should override conflicting gestures when VoiceOver is active
+###### VoiceOver Gestures that should be that should override conflicting gestures when VoiceOver is active
 
 - Swipe right: select and speak the next element 
 - Three finger swipe: scroll
