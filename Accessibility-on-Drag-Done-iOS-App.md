@@ -10,6 +10,12 @@ We should integrate as much as possible!
 - Vision: VoiceOver, Low vision accommodations and Reduce Motion
 - Mental Illness/Dissorder: Out of the box voiceOver / if user not preset it in the settings
 
+##### VoiceOver cheat sheet
+- Tap: select and speak
+- Double tap: activate
+- Swipe right: select and speak the next element 
+- Three finger swipe: scroll
+
 ##### VoiceOver Gestures that should be there even if VoiceOver is not activated
 
 - Tap: select and speak
