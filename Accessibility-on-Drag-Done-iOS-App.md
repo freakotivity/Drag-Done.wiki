@@ -6,12 +6,13 @@ We should integrate as much as possible! Fortunately is most of it already built
 
 #### Your Users Needs
 
-Thats System Settings we need to test on our app and fix if not working out of the box.
+###### Thats System Settings we need to test on our app and fix if not working out of the box.
 
 - Physical and Motor: Switch Control
 - Vision: VoiceOver, Low Vision Accommodations and Reduce Motion
+
 ###### This the app should be capable of with out one of the Accessibility Settings switched on.
-- Mental Illness/Dissorder: Out of the box voiceOver / if user not preset it in the settings
+- Mental Illness/Dissorder: VoiceOver and textLabel on the Tasks
 
 ### Vision
 
