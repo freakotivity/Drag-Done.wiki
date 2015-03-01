@@ -2,7 +2,7 @@ Go back to [Forum/wiki/iOS-Accessibility-API](https://github.com/freakotivity/Fo
 
 ### Your Implementation in the Drag Done iOS App
 
-We should integrate as much as possible!
+We should integrate as much as possible! Fortunately is most of it already built in into iOS.
 
 ##### Your Users Needs
 
