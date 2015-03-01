@@ -16,7 +16,7 @@ We should integrate as much as possible! Fortunately is most of it already built
 
 ### Vision
 
-#### VoiceOver cheat sheet
+#### VoiceOver 
 
 ###### VoiceOver Gestures that should be there even if VoiceOver is not activated
 
