@@ -34,6 +34,7 @@ blabla
 
 #### Reduce Motion
 
+The Tasks drop in animation has to be overwritten when Reduced Motion is activated.
 
 ***
 
