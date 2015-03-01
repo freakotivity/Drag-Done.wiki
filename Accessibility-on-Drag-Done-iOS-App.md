@@ -4,13 +4,13 @@ Go back to [Forum/wiki/iOS-Accessibility-API](https://github.com/freakotivity/Fo
 
 We should integrate as much as possible! Fortunately is most of it already built in into iOS.
 
-##### Your Users Needs
+#### Your Users Needs
 
 - Physical and Motor: Switch Control
 - Vision: VoiceOver, Low vision accommodations and Reduce Motion
 - Mental Illness/Dissorder: Out of the box voiceOver / if user not preset it in the settings
 
-##### VoiceOver cheat sheet
+#### VoiceOver cheat sheet
 
 ###### VoiceOver Gestures that should be there even if VoiceOver is not activated
 
