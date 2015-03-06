@@ -1,6 +1,6 @@
 ## Goal is to have a self-explanatory UI and a satisfying UX
 
-###### There could be most likely two ways to accomplish something on the app to get to same goal and we should keep in mind that not every user 
+###### There could be most likely two ways to accomplish something on the app to get to same goal and we should keep in mind that not every user is accustom to all gestures and have them in their intuitive gestures repertoire.
 
 ### Two Problems: Create a new Folder, new Task && Edit a Folder and Task
 
