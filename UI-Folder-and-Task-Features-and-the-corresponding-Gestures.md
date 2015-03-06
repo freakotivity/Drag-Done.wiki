@@ -9,15 +9,18 @@
 ### Create a new Folder - possibilities
 - + button on the right of the top bar
 - + new folder || add new folder — button
+- The pan gesture up and down that changes folder, we could make it so that it doesn't start over when it reaches end/beginning. Instead, when end (and/or beginning) is reached, there could be an empty view with just one button that says "Add Folder"
 
 ### Create a new Task - possibilities 
 + new task || add new task — button
 
 ### Edit a Folder - possibilities
 long press the top bar to edit the Folder
+Edit button that puts the whole thing in edit mode
 
 ### Edit a Task - possibilities
-long press the top bar to edit the Task
+(long press the top bar to edit the Task)  <-type error, no?
+long press the Task to edit the Task
 
 ### New Ideas
 having a ^ on the bottom of the screen, when clicked than a tab bar with functions come up
@@ -28,6 +31,7 @@ Having a Hamburger Menu with a Folder and Tasks list and the add folder or task 
 
 ### Intro - explanation - swipe thought - showing up the very first time should be avoided?
 - Do we find a way where it works fine?
+- Avoid Intro! Hints could show up, for example if user taps task.
 
 ### Examples of the (?) help button
 - iMove app by Apple, inc. - aslo uses blank space for explaining features and their icons
