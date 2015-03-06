@@ -1,4 +1,4 @@
-## Goal is to have a self-explanatory UI and a for everyone understandable UX
+## Goal is to have a self-explanatory UI and a UX that everyone can follow
 
 ### Two Problems: Create a new Folder, new Task && Edit a Folder and Task
 
