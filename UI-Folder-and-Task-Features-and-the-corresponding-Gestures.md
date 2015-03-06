@@ -25,6 +25,13 @@ long press the Task to edit the Task
 ### New Ideas
 - having a ^ on the bottom of the screen, when clicked than a tab bar with functions come up
 - Settings > Drag Done - as third person (carer) app setup for a client
+- related settings show up in the bottom notification bar / tab bar (like switch off read task name)
+
+### Out of the box ADHD/ADD accessibility 
+###### With tapping on a task ...
+- Hints could show up
+- a banner with the tasks name shows up 
+- the tasks name gets read by the iPhone (should be easy to switch off)
 
 ### Old Ideas
 Having a Hamburger Menu with a Folder and Tasks list and the add folder or task buttons.
@@ -38,4 +45,4 @@ Having a Hamburger Menu with a Folder and Tasks list and the add folder or task 
 
 ###### Intro - explanation - swipe thought - showing up the very first time should be avoided?
 - Do we find a way where it works fine?
-- Avoid Intro! Hints could show up, for example if user taps task.
+- ...
