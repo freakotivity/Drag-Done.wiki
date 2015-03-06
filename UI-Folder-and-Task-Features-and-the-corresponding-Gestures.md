@@ -23,15 +23,19 @@ Edit button that puts the whole thing in edit mode
 long press the Task to edit the Task
 
 ### New Ideas
-having a ^ on the bottom of the screen, when clicked than a tab bar with functions come up
-Settings > Drag Done - as third person (carer) app setup for a client
+- having a ^ on the bottom of the screen, when clicked than a tab bar with functions come up
+- Settings > Drag Done - as third person (carer) app setup for a client
 
 ### Old Ideas
 Having a Hamburger Menu with a Folder and Tasks list and the add folder or task buttons.
 
-### Intro - explanation - swipe thought - showing up the very first time should be avoided?
-- Do we find a way where it works fine?
-- Avoid Intro! Hints could show up, for example if user taps task.
-
 ### Examples of the (?) help button
 - iMove app by Apple, inc. - aslo uses blank space for explaining features and their icons
+
+***
+
+### Stuff we decide against and avoid 
+
+###### Intro - explanation - swipe thought - showing up the very first time should be avoided?
+- Do we find a way where it works fine?
+- Avoid Intro! Hints could show up, for example if user taps task.
