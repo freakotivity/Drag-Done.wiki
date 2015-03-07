@@ -1,3 +1,7 @@
+[Go to Home](https://github.com/freakotivity/Drag-Done/wiki)
+
+***
+
 ## Goal is to have a self-explanatory UI and a satisfying UX
 
 ###### There could be most likely two ways to accomplish the same thing on the app and we should keep in mind that not every user is accustom to all gestures and have them in their intuitive gestures repertoire.
